@@ -1,0 +1,1 @@
+Om deze opdracht te analyseren heb ik eerst de opdracht goed doorgenomen. Nadat het duidelijk was wat er van me werd verwacht heb ik een beetje onderzoek gedaan css grids om uiteindelijk te beginnen met het ontwerpen.
