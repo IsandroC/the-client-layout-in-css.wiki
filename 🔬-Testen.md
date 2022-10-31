@@ -1,0 +1,1 @@
+Om te testen heb ik gebruik gemaakt van een van de extensies in visual code studio. Met deze extensie kan ik elke aanpassing live zien zodat ik makkelijker aanpassingen kan maken aan mijn code en zo de juiste visuele output kan krijgen.
